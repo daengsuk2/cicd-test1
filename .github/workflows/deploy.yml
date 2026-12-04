@@ -14,5 +14,5 @@ jobs:
       - name: Hello World
         run: echo "Hello World"
 
-      - name: 명령어 실행
+      - name: command excute
         run: echo "Good Morning"
